@@ -1,0 +1,294 @@
+body {
+  background-color: #f4f7f9;
+  font-family:
+    "Inter",
+    -apple-system,
+    system-ui,
+    sans-serif;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.table-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filter-group-right {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.filter-bar input,
+.filter-bar select {
+  padding: 10px 14px;
+ 
+  background-color: #f5f5f5;
+  border-radius: 8px;
+
+  font-size: 14px;
+}
+
+.filter-bar input[type="text"] {
+  min-width: 250px;
+  
+}
+
+.filter-bar .Filter {
+  background-color: #888;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+}
+
+.filter-bar .Filter:hover {
+  background-color: #007bff;
+  color: white;
+  transition: 1s;
+}
+
+.responsive-table {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead th {
+  text-align: center;
+  padding: 15px 10px;
+  border-bottom: 2px solid black;
+  color: #444;
+  font-size: 14px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+tbody td {
+  padding: 12px 10px;
+  vertical-align: middle;
+  text-align: center;
+}
+
+.user-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.user-cell img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-cell .username {
+  display: block;
+  font-weight: 700;
+  color: #007bff;
+}
+
+.user-cell small {
+  color: #888;
+  font-size: 12px;
+}
+
+.badge-blue {
+  background-color: #3498db;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.badge-orange {
+  background-color: #f39c12;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 12px;
+  display: inline-block;
+}
+
+.badge-orange:hover{
+  background-color: rgb(99, 58, 28);
+  color: white;
+  transition: 1s;
+}
+
+.Handlsort {
+  background: #f39c12;
+  border: none;
+  color: white;
+  border-radius: 4px;
+  padding: 2px 5px;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.Handlsort:hover{
+  background-color: maroon;
+  color: white;
+  transition: 1s;
+}
+
+.pagination {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-top: 1px solid #eee;
+}
+
+.showing-text {
+  flex: 1;
+  font-size: 14px;
+  color: #666;
+}
+
+.pagination-controls {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.pagination .opti {
+  flex: 1;
+  max-width: 80px;
+  text-align: right;
+  height: 36px;
+}
+
+.pagination-controls button {
+  min-width: 35px;
+  height: 35px;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.pagination-controls button:hover{
+  background-color: red;
+  color: white;
+  transition: 1s;
+}
+
+.pagination-controls button.active-page {
+  background-color: green;
+  color: white;
+  border-color: green;
+}
+
+.pagination-controls .dots {
+  color: black;
+}
+
+.cards {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .responsive-table,
+  .filter-bar {
+    display: none;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #f9f9f9;
+    padding-bottom: 10px;
+  }
+
+  .card-header img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+  }
+
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .card-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+  }
+
+  .kepcoin-text {
+    font-weight: 700;
+    color: #f39c12;
+  }
+  .last-seen-text {
+    color: #888;
+    font-size: 12px;
+  }
+
+  .pagination {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+
+.loader {
+  text-align: center;
+  padding: 50px;
+  font-size: 20px;
+  font-weight: bold;
+}
